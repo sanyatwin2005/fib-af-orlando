@@ -510,7 +510,7 @@
                             </div>
                             <div>
                                 <div class="font-semibold text-white text-sm">Порядковый ранг в FIB</div>
-                                <div class="text-slate-400 text-xs mt-0.5">Наличие минимум 4-го порядкового ранга (Agent / Senior Agent) после прохождения стажировки.</div>
+                                <div class="text-slate-400 text-xs mt-0.5">Наличие минимум 3-го порядкового ранга в Федеральном Бюро Расследований.</div>
                             </div>
                         </li>
 
@@ -546,67 +546,73 @@
                     </ul>
                 </div>
 
-                <!-- Правая часть: Иерархия и должности отдела -->
+                <!-- Правая часть: Иерархия и должности отдела (без имен и повторов) -->
                 <div class="lg:col-span-6 glass-panel rounded-3xl p-8 border-t-4 border-t-amber-400">
                     <div class="font-mono text-xs text-amber-400 uppercase tracking-widest mb-2">// CHAIN OF COMMAND</div>
                     <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mb-6">Иерархия подразделения</h2>
 
                     <div class="space-y-2.5">
-                        <!-- Должности -->
-                        <div class="flex items-center justify-between p-3.5 rounded-xl bg-gradient-to-r from-amber-500/15 to-transparent border border-amber-500/30">
+                        <!-- 01 -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-gradient-to-r from-emerald-500/15 to-transparent border border-emerald-500/30">
                             <div class="flex items-center gap-3">
-                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-amber-500 text-slate-950">01</span>
+                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-emerald-400 text-slate-950">01</span>
+                                <span class="font-display font-bold text-white text-sm">Advisor Director</span>
+                            </div>
+                            <span class="text-xs text-emerald-300 font-mono">Советник Директора</span>
+                        </div>
+
+                        <!-- 02 -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-gradient-to-r from-rose-500/15 to-transparent border border-rose-500/30">
+                            <div class="flex items-center gap-3">
+                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-rose-500 text-white">02</span>
+                                <span class="font-display font-bold text-white text-sm">Assistant Director</span>
+                            </div>
+                            <span class="text-xs text-rose-300 font-mono">Ассистент Директора</span>
+                        </div>
+
+                        <!-- 03 -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-gradient-to-r from-amber-500/15 to-transparent border border-amber-500/30">
+                            <div class="flex items-center gap-3">
+                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-amber-500 text-slate-950">03</span>
                                 <span class="font-display font-bold text-white text-sm">Curator AF</span>
                             </div>
-                            <span class="text-xs text-amber-300 font-mono">Куратор отдела (Директорат)</span>
+                            <span class="text-xs text-amber-300 font-mono">Куратор подразделения</span>
                         </div>
 
-                        <div class="flex items-center justify-between p-3.5 rounded-xl bg-gradient-to-r from-cyan-500/15 to-transparent border border-cyan-500/30">
+                        <!-- 04 -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-gradient-to-r from-cyan-500/15 to-transparent border border-cyan-500/30">
                             <div class="flex items-center gap-3">
-                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-cyan-400 text-slate-950">02</span>
-                                <span class="font-display font-bold text-white text-sm">Head of AF</span>
+                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-cyan-400 text-slate-950">04</span>
+                                <span class="font-display font-bold text-white text-sm">Head AF</span>
                             </div>
-                            <span class="text-xs text-cyan-300 font-mono">Начальник подразделения</span>
+                            <span class="text-xs text-cyan-300 font-mono">Начальник отдела</span>
                         </div>
 
-                        <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
+                        <!-- 05 -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/70 border border-slate-800">
                             <div class="flex items-center gap-3">
-                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-700 text-cyan-300">03</span>
-                                <span class="font-display font-semibold text-white text-sm">Dep. Head of AF</span>
+                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-700 text-cyan-300">05</span>
+                                <span class="font-display font-semibold text-white text-sm">Deputy Head AF</span>
                             </div>
-                            <span class="text-xs text-slate-400 font-mono">Заместитель начальника</span>
+                            <span class="text-xs text-slate-400 font-mono">Заместитель начальника отдела</span>
                         </div>
 
-                        <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
+                        <!-- 06 -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/70 border border-slate-800">
                             <div class="flex items-center gap-3">
-                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-700 text-amber-300">04</span>
+                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-700 text-amber-300">06</span>
                                 <span class="font-display font-semibold text-white text-sm">Instructor AF</span>
                             </div>
                             <span class="text-xs text-slate-400 font-mono">Инструктор летной академии</span>
                         </div>
 
-                        <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
+                        <!-- 07 -->
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-900/70 border border-slate-800">
                             <div class="flex items-center gap-3">
-                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-800 text-slate-300">05</span>
-                                <span class="font-display font-semibold text-white text-sm">Senior Pilot</span>
+                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-800 text-slate-300">07</span>
+                                <span class="font-display font-semibold text-slate-300 text-sm">Pilot / Cadet AF</span>
                             </div>
-                            <span class="text-xs text-slate-400 font-mono">Старший пилот (Допуск к спецбортам)</span>
-                        </div>
-
-                        <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
-                            <div class="flex items-center gap-3">
-                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-800 text-slate-300">06</span>
-                                <span class="font-display font-semibold text-white text-sm">Pilot</span>
-                            </div>
-                            <span class="text-xs text-slate-400 font-mono">Основной летный состав</span>
-                        </div>
-
-                        <div class="flex items-center justify-between p-3.5 rounded-xl bg-slate-900/70 border border-slate-800">
-                            <div class="flex items-center gap-3">
-                                <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-800 text-slate-400">07</span>
-                                <span class="font-display font-semibold text-slate-300 text-sm">Cadet AF</span>
-                            </div>
-                            <span class="text-xs text-slate-500 font-mono">Курсант летной академии</span>
+                            <span class="text-xs text-slate-500 font-mono">Основной состав и курсанты</span>
                         </div>
                     </div>
                 </div>
@@ -661,12 +667,12 @@
                             <select id="fib-rank" required
                                 class="w-full px-4 py-3.5 rounded-xl bg-slate-950/80 border border-slate-700 focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 text-white outline-none transition-all">
                                 <option value="" disabled selected>Выберите ваш ранг...</option>
-                                <option value="4 — Agent">4 — Agent</option>
-                                <option value="5 — Senior Agent">5 — Senior Agent</option>
-                                <option value="6 — Special Agent">6 — Special Agent</option>
-                                <option value="7 — Secret Agent">7 — Secret Agent</option>
-                                <option value="8 — Supervisory Special Agent">8 — Supervisory Special Agent</option>
-                                <option value="9+ — Руководящий состав">9+ — Руководящий состав</option>
+                                <option value="3-й порядковый ранг">3-й порядковый ранг</option>
+                                <option value="4-й порядковый ранг">4-й порядковый ранг</option>
+                                <option value="5-й порядковый ранг">5-й порядковый ранг</option>
+                                <option value="6-й порядковый ранг">6-й порядковый ранг</option>
+                                <option value="7-й порядковый ранг">7-й порядковый ранг</option>
+                                <option value="8+ порядковый ранг">8+ порядковый ранг</option>
                             </select>
                             <p id="err-rank" class="hidden text-xs text-rose-400 mt-1.5 font-mono">Выберите ваш текущий ранг в FIB</p>
                         </div>
@@ -951,7 +957,7 @@
                 armor: 92,
                 agility: 70,
                 capacity: '6-8 агентов (Полная штурмовая группа HRT)',
-                clearance: 'Senior Pilot и выше',
+                clearance: 'Pilot / Instructor AF и выше',
                 equipment: 'Усиленная бронекапсула, система десантирования по тросам (Rappel), стелс-режим (Annihilator).',
                 desc: 'Тяжелый десантный вертолет для крупных спецопераций, рейдов на криминальные синдикаты и переброски полноценных боевых групп HRT в зоны активных перестрелок.',
                 svgIcon: `<svg class="w-16 h-16 text-amber-400" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
@@ -972,7 +978,7 @@
                 armor: 80,
                 agility: 94,
                 capacity: '1 пилот-ас',
-                clearance: 'Instructor / Head of AF (Особый допуск)',
+                clearance: 'Instructor AF / Head AF (Особый допуск)',
                 equipment: 'Сверхзвуковой форсаж, РЛС дальнего обнаружения, вертикальный взлет/посадка (VTOL).',
                 desc: 'Применяется исключительно в режиме ЧП и военного положения для перехвата угнанных воздушных судов и защиты бесполетных зон особого государственного значения.',
                 svgIcon: `<svg class="w-16 h-16 text-rose-400" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
